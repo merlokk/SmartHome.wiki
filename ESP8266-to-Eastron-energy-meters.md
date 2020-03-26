@@ -26,7 +26,7 @@ RS-485:
 
 Connections:
 
-- Serial port ESP8266 - to TTL/RS-485 convertor
+- Serial port ESP8266 (Tx - IO1, Rx - IO3) - to TTL/RS-485 convertor
 - Serial1 port ESP8266 - debug port
 - LED1 - GPIO12 ESP8266
 - LED2 - GPIO14 ESP8266
